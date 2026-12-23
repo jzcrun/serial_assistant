@@ -1,0 +1,23 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- PyInstaller 构建产物 ----
+build/
+dist/
+
+# ---- WorkBuddy 内部数据（不删除，仅不纳入版本管理）----
+.workbuddy/
+*.miora
+
+# ---- 编辑器 / 系统 / 临时 ----
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.log
+*.bak
+*.tmp

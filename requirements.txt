@@ -1,0 +1,7 @@
+# 串口收发助手 · 运行依赖
+# 安装: pip install -r requirements.txt -i https://pypi.org/simple
+# 注: 部分国内镜像缺少 PyQt5 的 abi3 wheel，建议指定官方源
+# 构建 exe（可选，非运行依赖）: pip install pyinstaller
+
+PyQt5>=5.15.11,<6
+pyserial>=3.5,<4
